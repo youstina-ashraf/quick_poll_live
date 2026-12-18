@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "591062314242",
+    "project_id": "quick-poll-live-36acf",
+    "storage_bucket": "quick-poll-live-36acf.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:591062314242:android:4e3a5576ace2491951661b",
+        "android_client_info": {
+          "package_name": "com.example.flutter_clean_starter"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDzmleUHHfX2CFaJi7ukgbswiuyasfDwTI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
